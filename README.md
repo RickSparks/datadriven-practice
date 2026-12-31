@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rugged_goat_7871), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back for More](./practice/spark/back-for-more) | Spark | Easy | 2026-12-31 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-31 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-31 |
 
